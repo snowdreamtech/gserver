@@ -2,9 +2,9 @@ name: GitHub Actions Version Updater
 
 # Controls when the action will run.
 on:
-  schedule:
-    # Automatically run on every Day
-    - cron: "02 19 * * *"
+  # schedule:
+  #   # Automatically run on every Day
+  #   - cron: "02 19 * * *"
   workflow_dispatch:
 
 jobs:
